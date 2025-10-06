@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>Event Registration System</h1>
+    <p>Find events, register, and manage your participation.</p>
+  </header>
+
+  <main>
+    <!-- Event List -->
+    <section id="events">
+      <h2>Upcoming Events</h2>
+      <div id="eventList" class="card-container"></div>
+    </section>
+
+    <!-- Registration Form -->
+    <section id="register">
+      <h2>Register for an Event</h2>
+      <form id="registrationForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+
+        <select id="eventSelect">
+          <option value="">-- Select an Event --</option>
+        </select>
+
+        <input type="text" id="customEvent" placeholder="Or type your own event name (optional)" />
+
+        <button type="submit">Register</button>
+      </form>
+      <p id="registerMessage" class="message"></p>
+    </section>
+
+    <!-- Displaying all User Registrations -->
+    <section id="myRegistrations">
+      <h2>My Registrations</h2>
+      <ul id="registrationList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by Harrison Daniel Chinomso</p>
+    <p><a href="https://github.com/Daniel-code-OrbitForge" target="_blank">GitHub Profile</a></p>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
